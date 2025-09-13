@@ -1,0 +1,25 @@
+.dashboard-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  margin-bottom: 32px;
+  overflow: hidden;
+}
+.dashboard-card-header {
+  background: linear-gradient(90deg, #4e54c8 0%, #8f94fb 100%);
+  color: #fff;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+}
+.dashboard-card-icon {
+  margin-right: 12px;
+  font-size: 1.3rem;
+}
+.dashboard-card-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.dashboard-card-content {
+  padding: 24px;
+}

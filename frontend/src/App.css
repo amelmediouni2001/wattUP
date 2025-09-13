@@ -118,3 +118,36 @@
   float: right;
   margin-bottom: 1rem;
 }
+
+.anomaly-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+.anomaly-table th, .anomaly-table td {
+  padding: 12px 8px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+.badge-warning {
+  background: #f39c12;
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+.btn-analyse {
+  background: #16a085;
+  color: #fff;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.btn-analyse:hover {
+  background: #138d75;
+}

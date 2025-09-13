@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import './App.css';
 import VisualisationGraph from './VisualisationGraph';
+import DashboardCard from './DashboardCard';
 
 // Données statiques pour le dashboard
 const threshold = 100;
@@ -42,13 +43,12 @@ function Dashboard() {
   };
 
   return (
-    <div className="dashboard-container">
-      <h2>Tableau de bord énergétique</h2>
+    <DashboardCard title="Liste des Anomalies Récentes" icon={<span role="img" aria-label="alert">⚠️</span>}>
       <div className="filter-buttons">
         <button onClick={() => setFilter('All')} className={filter === 'All' ? 'active' : ''}>Tout</button>
         <button onClick={() => setFilter('Anomalie')} className={filter === 'Anomalie' ? 'active' : ''}>Anomalie</button>
       </div>
-      <table className="dashboard-table">
+      <table className="anomaly-table">
         <thead>
           <tr>
             <th>Ligne</th>
@@ -65,7 +65,7 @@ function Dashboard() {
               <td>{row.temps}</td>
               <td>{row.consommation}</td>
               <td>{threshold}</td>
-              <td><button onClick={() => handleViewGraph(row.ligne)}>Voir visualisation</button></td>
+              <td><button className="btn-analyse" onClick={() => handleViewGraph(row.ligne)}>Voir visualisation</button></td>
             </tr>
           ))}
         </tbody>
@@ -78,7 +78,7 @@ function Dashboard() {
           data={ligneData[selectedLigne]}
         />
       )}
-    </div>
+    </DashboardCard>
   );
 }
 
